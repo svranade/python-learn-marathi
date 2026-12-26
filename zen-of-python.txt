@@ -1,0 +1,53 @@
+The term Zen is derived from the Japanese pronunciation of the Middle Chinese word 禪 (chán), an abbreviation of 禪那 (chánnà), which is a Chinese transliteration of the Sanskrit word ध्यान dhyāna ("meditation")
+
+Peters's Zen of Python was included  in the language's official Python Enhancement Proposals and was released into the public domain. It is also included as an Easter egg in the Python interpreter, where it can be displayed by entering following at python 
+
+>>import this
+
+        Beautiful is better than ugly.
+        Explicit is better than implicit.
+        Simple is better than complex.
+        Complex is better than complicated.
+        Flat is better than nested.
+        Sparse is better than dense.
+        Readability counts.
+        Special cases aren't special enough to break the rules.
+        Although practicality beats purity.
+        Errors should never pass silently.
+        Unless explicitly silenced.
+        In the face of ambiguity, refuse the temptation to guess.
+        There should be one– and preferably only one –obvious way to do it.
+        Although that way may not be obvious at first unless you're Dutch.
+        Now is better than never.
+        Although never is often better than right now.
+        If the implementation is hard to explain, it's a bad idea.
+        If the implementation is easy to explain, it may be a good idea.
+        Namespaces are one honking great idea – let's do more of those!
+
+झेन हा शब्द मध्य चिनी शब्द 禪 (chán), 禪那 (chánnà) चा संक्षेप, जो संस्कृत शब्द ध्यान ("ध्यान") चे चीनी लिप्यंतरण आहे, या जपानी उच्चारावरून आला आहे.
+
+पीटर्सचे झेन ऑफ पायथॉन भाषेच्या अधिकृत पायथॉन भाषेमध्ये समाविष्ट केले आहे,  पायथॉन >>>या चिन्हावर वर खालील प्रमाणे टाईप केल्यास दिसू लागते.
+
+>>import this
+
+        कुरुपापेक्षा सुंदर चांगले 
+        अस्पष्ट पेक्षा स्पष्ट चांगले 
+        साधे हे क्लिष्टपेक्षा चांगले 
+        गुंतागुंतीपेक्षा क्लिष्ट चांगले 
+
+       आतल्या गाठीपेक्षा सरळ सूत  चांगले 
+         दाट पेक्षा पातळ चांगले 
+        सहज समजण्यासारखे चांगले
+        विशेष प्रकारचे लिखाण नियम मोडण्यासाठी पुरेसे विशेष नसतात
+        जरी व्यावहारिकता शुद्धतेपेक्षा उपयुक्त असते
+        तरी चुका कधीही नकळत्या राहू  नयेत.
+        त्यांचे स्पष्टपणे निरसन करणे आवश्यक आहे
+        अस्पष्टता असेल तरी अंदाज करण्याचा मोह करू नका
+        ते करण्याचा एक- आणि प्राधान्याने फक्त एकच-स्पष्ट मार्ग असतो.
+          जोपर्यंत तुम्ही  प्रयत्न करीत नाही तोपर्यंत तो मार्ग प्रथम स्पष्ट नसेल.
+        जरी आता करणे कधीही न करण्यापेक्षा चांगले वाटत नसले 
+		  तरी कधीही न करण्यापेक्षा आता करणे श्रेयस्कर असते
+       कार्य करण्यात स्पष्टता नसणे वाईट
+       कार्यपद्धती सोपी केल्यास  स्पष्ट करणे सोपे असेल, तर ती चांगली कल्पना असू शकते.
+        नेमस्पेस ही एक चांगली कल्पना आहे – चला त्यापैकी आणखी काही करूया!
+

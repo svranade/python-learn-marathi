@@ -1,0 +1,149 @@
+ पायथॉन प्रोग्रॅमिंग  
+ 
+import turtle
+painter = turtle.Turtle()
+TEXT = ("Arial", 12, "normal")
+HEADING = ("Arial", 14, "bold")
+
+
+def introduction():
+	painter.penup()
+	painter.goto(-150, 180)
+	painter.write("""
+ज्ञानदीपमध्ये पायथॉन शिका.
+""", align="LEFT", font=HEADING)
+	
+	painter.penup()
+	painter.goto(-150, 150)
+	painter.write("""
+टर्टल ग्राफिक्स -   त्रिकोण, चौकोन, पंचकोन, आणि षटकोन 
+""", align="left", font=TEXT)
+
+def shapes():
+	#---------
+	painter.penup()	
+	painter.goto(-150,50)
+	painter.pendown()
+	print ("Traingle")
+	#---------
+	# Draw triangle
+	painter.pencolor("red")
+	for i in range(3):
+		painter.forward(80)
+		painter.left(120)
+	#---------	
+	painter.penup()
+	painter.goto(0,50)
+	painter.pendown()
+	#---------	
+	# Draw rectangle
+	painter.pencolor("green")
+	for i in range(4):
+		painter.forward(80)
+		painter.left(90)
+	#---------	
+	painter.penup()
+	painter.goto(-120, -120)
+	painter.pendown()
+	#---------	
+	# Draw pentagon
+	painter.pencolor("blue")
+	for i in range(5):
+		painter.forward(80)
+		painter.left(72)
+	#---------	
+	painter.penup()
+	painter.goto(80,-120)	
+	painter.pendown()
+	#---------	
+	# Draw Hexagon
+	painter.pencolor("red")
+	for i in range(6):
+		painter.forward(80)
+		painter.left(60)
+def contact():
+	painter.pencolor("blue")
+	painter.penup()
+	painter.goto(-150, -150)
+	painter.write("""
+	Contact - info@dnyandeep.com / 9422410520
+""", align="left", font=TEXT)
+introduction()
+shapes()	
+contact()		
+turtle.done()
+
+
+<iframe src="https://trinket.io/embed/python/21b4afa610" width="100%" height="356" frameborder="0" marginwidth="0" marginheight="0" allowfullscreen></iframe>
+
+
+
+
+ # This is a guess the number game.
+import random
+ 
+guessesTaken = 0
+ 
+print('मनाती आकडा  ओळखा.')
+
+ 
+number = random.randint(1, 100)
+print( 'मी 1 ते 100 यामधील एक आकडा मनात धरला आहे. ')
+ 
+while guessesTaken < 10:
+    print('तो ओळखा.') # There are four spaces in front of print.
+    guess = input()
+    guess = int(guess)
+ 
+    guessesTaken = guessesTaken + 1
+ 
+    if guess < number:
+        print('तुमचा अंदाज फार कमी आहे. पुन्हा प्रयत्न करा.') # There are eight spaces in front of print.
+ 
+    if guess > number:
+        print('तुमचा अंदाज फार जास्त आहे. पुन्हा अंजर करा.')
+ 
+    if guess == number:
+        break
+ 
+if guess == number:
+    guessesTaken = str(guessesTaken)
+    print('बरोबर,  तुमचा अंदाज ' + guessesTaken + ' प्रयत्नांनंतर बरोबर आला. अभिनंदन.')
+ 
+if guess != number:
+    number = str(number)
+    print('नाही. मी मनात धरलेला आकडा होता  ' + number)
+ 
+ 
+ मनातला आकडा ओळखा.
+ट्रिंकलेट मुविधा वापरल्याम आपल्याला पायथॉन प्रोग्रॅम इंटरनेटवर सहजपणे चालवून पाहता येतात. मनातला आकडा ओळखा. हा असाच एक छोटा प्रोग्रॅम उदाहरणादाखल दिला आहे.
+
+------
+
+मनातील आकडा  ओळखा.
+मी 1 ते 100 यामधील एक आकडा मनात धरला आहे. 
+तो ओळखा.
+ 56
+तुमचा अंदाज फार कमी आहे. पुन्हा प्रयत्न करा.
+तो ओळखा.
+ 76
+तुमचा अंदाज फार जास्त आहे. पुन्हा प्रयत्न करा.
+तो ओळखा.
+ 64
+तुमचा अंदाज फार जास्त आहे. पुन्हा प्रयत्न करा.
+तो ओळखा.
+ 60
+तुमचा अंदाज फार जास्त आहे. पुन्हा प्रयत्न करा.
+तो ओळखा.
+ 57
+तुमचा अंदाज फार कमी आहे. पुन्हा प्रयत्न करा.
+
+------- 
+
+ 
+
+वरील प्रोग्रॅममध्ये  हवे तसे बदल करा व उत्तर पहा.
+
+
+----
+https://hourofpython.trinket.io/from-blocks-to-code-with-trinket#/blocks/meet-tina
